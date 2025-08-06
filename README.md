@@ -1,5 +1,5 @@
-1. What are some key metrics you would track to measure the performance of
-Facebook and Instagram posts?
+**1. What are some key metrics you would track to measure the performance of
+Facebook and Instagram posts?**
 
 Key Matrics Would Be
 1. Awareness Metrics
@@ -28,7 +28,7 @@ Key Matrics Would Be
  CPM (Cost Per 1,000 Impressions): Cost-effectiveness of visibility.
  Conversion Rate: Success of the ad in driving desired actions.
 
-2. How would you determine if an Instagram Reel is performing well?
+**2. How would you determine if an Instagram Reel is performing well?**
 
 To determine if an Instagram Reel is performing well, you need to evaluate both quantitative metrics
 and qualitative insights. Here&#39;s how you can assess performance:
@@ -47,8 +47,8 @@ audience.
 (impressions). A low ratio could mean people are rewatching.
 We can also compare these with static post .
 .
-
-3. How would you A/B test different ad creatives on Facebook?
+****
+**3. How would you A/B test different ad creatives on Facebook?******
 
 To A/B test different ad creatives on Facebook, I would follow a structured approach:
 1. First, I would clearly define the campaign goal—such as increasing click-through rate (CTR),
@@ -69,7 +69,7 @@ the goal, and also check cost-efficiency metrics.
 8. scaling the winning creative and consider testing other variables (like audience
 segments or landing pages) in subsequent rounds.
 
-4. What insights can you gain from the provided dataset?
+**4. What insights can you gain from the provided dataset?**
 Instagram
  Audience Demographics:
  The majority of followers are aged 35–44 (7.3K), followed by 25–34 (2.5K) and 45–54 (2.2K).
